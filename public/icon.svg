@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F7FC"/>
+      <stop offset="100%" stop-color="#E7E5F5"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="128" y1="184" x2="384" y2="344" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142246"/>
+      <stop offset="100%" stop-color="#070D1D"/>
+    </linearGradient>
+    <linearGradient id="eye" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Antenna -->
+  <line x1="256" y1="112" x2="256" y2="148" stroke="#94A3B8" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="256" cy="100" r="18" fill="#60A5FA"/>
+  <!-- Ear Pods -->
+  <rect x="82" y="218" width="38" height="84" rx="19" fill="#E2E8F0"/>
+  <rect x="392" y="218" width="38" height="84" rx="19" fill="#E2E8F0"/>
+  <!-- Head Shell -->
+  <rect x="108" y="148" width="296" height="224" rx="96" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="6"/>
+  <!-- Dark Visor -->
+  <rect x="136" y="182" width="240" height="156" rx="64" fill="url(#visor)"/>
+  <!-- Glowing Eyes -->
+  <rect x="184" y="220" width="44" height="58" rx="22" fill="url(#eye)"/>
+  <rect x="284" y="220" width="44" height="58" rx="22" fill="url(#eye)"/>
+  <!-- Eye Pupils / Highlights -->
+  <circle cx="200" cy="238" r="8" fill="#FFFFFF"/>
+  <circle cx="300" cy="238" r="8" fill="#FFFFFF"/>
+  <!-- Rosy Cheeks -->
+  <ellipse cx="174" cy="292" rx="16" ry="9" fill="#F472B6" fill-opacity="0.45"/>
+  <ellipse cx="338" cy="292" rx="16" ry="9" fill="#F472B6" fill-opacity="0.45"/>
+  <!-- Smile -->
+  <path d="M230 296 Q256 320 282 296" stroke="#E0F2FE" stroke-width="9" stroke-linecap="round" fill="none"/>
+</svg>

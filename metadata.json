@@ -1,0 +1,6 @@
+{
+  "name": "PUL – The Bridge",
+  "description": "A calm, neutral AI communication translator between students and parents grounded in psychology theories of motivation, emotion, and attitude.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
